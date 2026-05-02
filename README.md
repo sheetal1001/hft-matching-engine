@@ -28,13 +28,19 @@ cmake --build .
 (In Terminal)
 Steps to Generate data
 Run the command
+```bash
 .\Debug\generate_data.exe
+```
 
 To Run the program
+```bash
 .\Debug\engine.exe
+```
 
 To Run the unit tests
+```bash
 .\Debug\run_tests.exe
+```
 
 ## NOTE:
 While this repository focuses entirely on the Matching Engine (the core of the exchange itself), a real-world quantitative trading firm's architecture is obviously very complicated involving several other massive systems. 
