@@ -1,0 +1,8 @@
+# Cmake build 
+build/
+
+# vscode
+.vscode/
+
+# generated data
+data/*.csv
